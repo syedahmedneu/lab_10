@@ -1,0 +1,12 @@
+target/
+build/
+dist/
+nbproject/private/
+*.class
+.DS_Store
+
+# local database credentials
+config/db.properties
+
+# local test database settings
+config/db.test.properties
